@@ -1,0 +1,12 @@
+SWYNEX TASK 03 - VALIDATION SUMMARY
+Python reference testbench executed successfully.
+Total cases: 19
+PASS: 19
+FAIL: 0
+
+Required validation examples:
+T08: expected=1; observed=1; status=PASS; evidence=results/simulation-results.csv and evidence/python-testbench-log.txt
+V01: expected=X; observed=X; status=PASS; evidence=results/simulation-results.csv and evidence/python-testbench-log.txt
+V02: expected=X; observed=X; status=PASS; evidence=results/simulation-results.csv and evidence/python-testbench-log.txt
+
+Note: Python reference simulation was executed locally. The SystemVerilog testbench source is included, but native HDL execution requires Icarus Verilog or another compatible simulator.
